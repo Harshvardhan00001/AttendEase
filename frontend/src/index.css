@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    /* Brand & Accent Tokens (Light Mode Only) */
+    /* Brand & Accent Tokens (Light Mode - Verified Trust Indigo) */
     --brand-primary: #4F46E5;
     --brand-primary-hover: #4338CA;
     --brand-secondary: #06B6D4;
@@ -19,26 +19,248 @@
     --bg-surface-elevated: #F8FAFC;
     --border-subtle: #E2E8F0;
     --border-strong: #CBD5E1;
-    --text-primary: #0F172A;
-    --text-secondary: #64748B;
-    --text-muted: #94A3B8;
+    --text-primary: #0B0C0E;
+    --text-secondary: #5D6470;
+    --text-muted: #8F95A0;
   }
 
   html {
-    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-family: 'Geist', system-ui, sans-serif;
   }
 
   body {
     background-color: #ffffff;
-    color: var(--text-primary);
+    color: #000000;
   }
 
   code, pre, .font-mono {
-    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-family: 'Geist Mono', monospace;
   }
 }
 
-/* Custom Micro-Interaction & Scan Utilities */
+/* Landing Page Design System: B1 Typography & Text Styles */
+@layer utilities {
+  .heading-1 {
+    font-size: 3.75rem; /* 60px */
+    line-height: 1; /* 60px */
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+  .heading-2 {
+    font-size: 3rem; /* 48px */
+    line-height: 1; /* 48px */
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+  .heading-3 {
+    font-size: 2.25rem; /* 36px */
+    line-height: 2.5rem; /* 40px */
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  .heading-4 {
+    font-size: 1.875rem; /* 30px */
+    line-height: 2.25rem; /* 36px */
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  .heading-5 {
+    font-size: 1.5rem; /* 24px */
+    line-height: 2rem; /* 32px */
+    font-weight: 600;
+    text-wrap: balance;
+  }
+  .heading-6 {
+    font-size: 1.25rem; /* 20px */
+    line-height: 1.75rem; /* 28px */
+    font-weight: 600;
+    text-wrap: balance;
+  }
+  .title-1 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    font-weight: 500;
+  }
+  .title-2 {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    font-weight: 500;
+  }
+  .title-3 {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 500;
+  }
+  .title-4 {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 500;
+  }
+  .title-5 {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 500;
+  }
+  .body-1 {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 600;
+    text-wrap: pretty;
+  }
+  .body-2 {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 500;
+    text-wrap: pretty;
+  }
+  .body-3 {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 400;
+    text-wrap: pretty;
+  }
+  .body-4 {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 600;
+    text-wrap: pretty;
+  }
+  .body-5 {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 500;
+    text-wrap: pretty;
+  }
+  .body-6 {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 400;
+    text-wrap: pretty;
+  }
+  .button-lg {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    font-weight: 600;
+  }
+  .button-md {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 600;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  .button-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 600;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .button-xsm {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 600;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+  .caption-1 {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 500;
+  }
+  .caption-2 {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 400;
+  }
+  .caption-3 {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 600;
+  }
+  .caption-4 {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 500;
+  }
+  .caption-5 {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 400;
+  }
+
+  /* B5: Hero heading text gradients */
+  .hero-gradient-text-dark {
+    background: linear-gradient(to right, #FFFFFF, #9B9B9B);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .hero-gradient-text-light {
+    background: linear-gradient(to right, #000000, #666666);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+/* Custom Micro-Interaction & Motion Utilities */
+@keyframes enterRise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-enter-1 {
+  animation: enterRise 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-enter-2 {
+  animation: enterRise 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.08s forwards;
+}
+
+.animate-enter-3 {
+  animation: enterRise 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.16s forwards;
+}
+
+.animate-enter-4 {
+  animation: enterRise 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.24s forwards;
+}
+
+.animate-enter-5 {
+  animation: enterRise 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.32s forwards;
+}
+
+.animate-enter-6 {
+  animation: enterRise 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.40s forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-enter-1,
+  .animate-enter-2,
+  .animate-enter-3,
+  .animate-enter-4,
+  .animate-enter-5,
+  .animate-enter-6 {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
 @keyframes scanline {
   0% {
     top: 0%;
@@ -55,6 +277,52 @@
 
 .animate-scanline {
   animation: scanline 2.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes laserSweep {
+  0% {
+    transform: translateY(0%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(260px);
+    opacity: 0;
+  }
+}
+
+.animate-laser-sweep {
+  animation: laserSweep 1.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* Scroll-driven Reveal Utilities */
+.reveal-init {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-init {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .animate-laser-sweep,
+  .animate-scanline {
+    animation: none;
+  }
 }
 
 /* Tamper-proof Radial Glow for WebSocket QR & Cryptographic Containers */

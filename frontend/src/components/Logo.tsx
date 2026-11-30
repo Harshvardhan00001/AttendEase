@@ -5,6 +5,7 @@ interface LogoProps {
   imgClassName?: string;
   size?: 'xs' | 'sm' | 'md' | 'lg' | 'xl';
   showText?: boolean;
+  showTagline?: boolean;
   versionBadge?: string;
 }
 
@@ -21,6 +22,7 @@ export const Logo: React.FC<LogoProps> = ({
   imgClassName = '',
   size = 'md',
   showText = false,
+  showTagline = false,
   versionBadge,
 }) => {
   const sizeClass = sizeMap[size] || sizeMap.md;
@@ -38,19 +40,21 @@ export const Logo: React.FC<LogoProps> = ({
 
       {showText && (
         <div className="flex flex-col text-left">
-          <div className="flex items-center gap-1.5">
+          <div className="flex items-center gap-2">
             <span className="text-xl font-bold tracking-tight text-slate-900 leading-none">
-              Attend<span className="text-indigo-600">Ease</span>
+              Attend<span className="text-brand">Ease</span>
             </span>
             {versionBadge && (
-              <span className="text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded bg-cyan-500/10 text-cyan-700 border border-cyan-500/20 font-mono">
+              <span className="text-[13px] font-semibold px-2 py-0.5 rounded bg-slate-100 text-slate-700">
                 {versionBadge}
               </span>
             )}
           </div>
-          <span className="text-[10px] text-slate-500 font-medium tracking-wider uppercase font-mono mt-0.5">
-            Cryptographic Biometric Attendance
-          </span>
+          {showTagline && (
+            <span className="text-[13px] text-slate-500 font-normal mt-0.5">
+              Cryptographic Biometric Attendance
+            </span>
+          )}
         </div>
       )}
     </div>

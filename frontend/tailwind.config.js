@@ -8,11 +8,40 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', '-apple-system', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+        sans: ['"Geist"', 'system-ui', 'sans-serif'],
+        mono: ['"Geist Mono"', 'monospace'],
+      },
+      transitionTimingFunction: {
+        'design-base': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+      spacing: {
+        'spacing-0': '0px',
+        'spacing-25': '2px',
+        'spacing-50': '4px',
+        'spacing-75': '8px',
+        'spacing-100': '12px',
+        'spacing-200': '16px',
+        'spacing-300': '24px',
+        'spacing-400': '32px',
+        'spacing-500': '40px',
+        'spacing-600': '48px',
+        'spacing-700': '64px',
+        'spacing-800': '80px',
+        'spacing-900': '96px',
       },
       colors: {
         foreground: 'var(--text-primary)',
+        cobalt: {
+          DEFAULT: '#1f2de6',
+          hover: '#1924b8',
+          light: '#3d4aff',
+        },
+        ink: {
+          DEFAULT: '#0b0c0e',
+          pure: '#000000',
+        },
+        muted: '#5d6470',
+        ground: '#eef0f3',
         brand: {
           DEFAULT: 'var(--brand-primary)',
           hover: 'var(--brand-primary-hover)',
@@ -42,6 +71,8 @@ export default {
           700: '#374151',
         },
         surface: {
+          DEFAULT: '#e2e5ea',
+          light: '#f1f3f7',
           primary: 'var(--bg-primary)',
           card: 'var(--bg-surface)',
           elevated: 'var(--bg-surface-elevated)',
