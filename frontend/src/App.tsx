@@ -5,7 +5,6 @@ import { Register } from "./components/Register";
 import User from "./Dashboard/User";
 import Teacher from "./Dashboard/Teacher";
 import DemoCredentials from "./components/DemoCredentials";
-import { AnimatedGridBackground } from "./components/AnimatedGridBackground";
 import InteractiveGridDemo from "./components/ui/demo";
 
 const router = createBrowserRouter([
@@ -41,14 +40,8 @@ const router = createBrowserRouter([
 
 export const App = () => {
   return (
-    <div className="relative min-h-screen bg-white">
-      {/* Global Interactive Grid Background (Light Mode) */}
-      <AnimatedGridBackground />
-      
-      {/* Route content mounted above the background */}
-      <div className="relative z-10">
-        <RouterProvider router={router} />
-      </div>
+    <div className="min-h-screen bg-white">
+      <RouterProvider router={router} />
     </div>
   );
 };
