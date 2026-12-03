@@ -1,57 +1,57 @@
 import React from 'react';
 import { Navbar } from './landing/Navbar';
 import { HeroSimulator } from './landing/HeroSimulator';
-import { TrustStrip } from './landing/TrustStrip';
-import { SideBySideCompare } from './landing/SideBySideCompare';
+import { RealTimeOverview } from './landing/RealTimeOverview';
+import { FeaturesGridSection } from './landing/FeaturesGridSection';
 import { WorkflowSteps } from './landing/WorkflowSteps';
-import { SecurityInspector } from './landing/SecurityInspector';
-import { BentoFeatures } from './landing/BentoFeatures';
-import { FaqSection } from './landing/FaqSection';
+import { LiveDashboardPreview } from './landing/LiveDashboardPreview';
+import { SmartWorkflows } from './landing/SmartWorkflows';
+import { IntegrationsSection } from './landing/IntegrationsSection';
 import { ConversionBanner } from './landing/ConversionBanner';
 import { Footer } from './landing/Footer';
 
 export const Home: React.FC = () => {
   return (
-    <div className="min-h-screen text-slate-900 font-sans selection:bg-indigo-500/20 selection:text-indigo-900 antialiased overflow-x-hidden">
+    <div className="min-h-screen bg-white text-[#1E1645] font-sans selection:bg-violet-500/20 selection:text-violet-950 antialiased overflow-x-hidden">
       {/* Skip to Content Link for accessibility */}
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:bg-white focus:text-slate-900 focus:border focus:border-slate-300 focus:rounded-lg shadow-md text-xs font-semibold"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:bg-white focus:text-[#1E1645] focus:border focus:border-violet-200 focus:rounded-lg shadow-md text-xs font-semibold"
       >
         Skip to main content
       </a>
 
-      {/* Floating Pill Glassmorphism Navbar with Top Announcement */}
+      {/* Light White & Violet Top Navigation */}
       <Navbar />
 
       {/* Main Content Sections */}
       <main id="main-content">
-        {/* Hero Section & Interactive Verification Simulator */}
+        {/* Hero Section with Dashboard Mockup & Face-Scan Verification Card */}
         <HeroSimulator />
 
-        {/* Institutional Trust Strip & Security Standards Ticker */}
-        <TrustStrip />
+        {/* Real-Time Overview Metrics */}
+        <RealTimeOverview />
 
-        {/* Side-by-Side Diff Comparison Matrix (Paper vs QR vs Kiosk vs AttendEase) */}
-        <SideBySideCompare />
+        {/* Everything You Need in One Platform (2x2 Features Grid) */}
+        <FeaturesGridSection />
 
-        {/* 3-Step SaaS Monospace Workflow */}
+        {/* Streamlined 3-Step Workflow Timeline */}
         <WorkflowSteps />
 
-        {/* Dual-Tab Security & Privacy Inspector (Subnet Guard & Biometric Vault) */}
-        <SecurityInspector />
+        {/* Live Attendance Dashboard Status Preview */}
+        <LiveDashboardPreview />
 
-        {/* Bento Grid Platform Capabilities */}
-        <BentoFeatures />
+        {/* Smart Workflows for Every Team */}
+        <SmartWorkflows />
 
-        {/* Interactive FAQ Accordion */}
-        <FaqSection />
+        {/* Seamless Integrations Hub */}
+        <IntegrationsSection />
 
-        {/* Conversion CTA Banner */}
+        {/* Transform Your Workplace Today Wave Banner */}
         <ConversionBanner />
       </main>
 
-      {/* Multi-Column Semantic Footer */}
+      {/* Deep Violet Footer */}
       <Footer />
     </div>
   );
