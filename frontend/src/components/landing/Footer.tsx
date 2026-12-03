@@ -1,128 +1,120 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Logo } from '../Logo';
 
 export const Footer: React.FC = () => {
   const navigate = useNavigate();
 
   return (
-    <footer className="border-t border-slate-200 bg-white py-14 px-4 sm:px-6 lg:px-8 text-xs text-slate-600">
-      <div className="max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
-          
-          {/* Brand Col */}
+    <footer className="bg-[#18103D] border-t border-white/10 text-violet-200/80 py-14 px-4 sm:px-6 lg:px-8 text-xs">
+      <div className="max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-10 mb-12">
+          {/* Product */}
           <div className="space-y-3">
-            <div
-              onClick={() => navigate('/')}
-              className="cursor-pointer inline-flex items-center gap-2"
-            >
-              <Logo size="sm" showText={true} showTagline={false} versionBadge="v2.4" />
-            </div>
-            <p className="text-slate-500 max-w-xs leading-relaxed">
-              Smart attendance verification combining on-premises network gateway validation and ephemeral client-side biometric matching.
-            </p>
-          </div>
-
-          {/* Architecture */}
-          <div className="space-y-2.5">
-            <div className="font-semibold text-slate-900 uppercase font-mono tracking-wider text-[11px]">
-              Architecture
-            </div>
-            <ul className="space-y-1.5 text-slate-600">
+            <h3 className="text-sm font-semibold text-white">Product</h3>
+            <ul className="space-y-2">
               <li>
-                <a href="#console" className="hover:text-slate-950 transition-colors">
-                  Telemetry Console
+                <a href="#features" className="hover:text-white transition-colors">
+                  Features &amp; Face Scan
                 </a>
               </li>
               <li>
-                <a href="#how-it-works" className="hover:text-slate-950 transition-colors">
-                  System Data Flow
+                <a href="#overview" className="hover:text-white transition-colors">
+                  Real-Time Overview
                 </a>
               </li>
               <li>
-                <a href="#security" className="hover:text-slate-950 transition-colors">
-                  Subnet CIDR Gatekeeper
+                <a href="#workflows" className="hover:text-white transition-colors">
+                  Smart Workflows
                 </a>
               </li>
               <li>
-                <a href="#security" className="hover:text-slate-950 transition-colors">
-                  Client Biometric Vault
+                <a href="#integrations" className="hover:text-white transition-colors">
+                  Integrations
                 </a>
               </li>
             </ul>
           </div>
 
-          {/* Access */}
-          <div className="space-y-2.5">
-            <div className="font-semibold text-slate-900 uppercase font-mono tracking-wider text-[11px]">
-              Portals
-            </div>
-            <ul className="space-y-1.5 text-slate-600">
+          {/* Company */}
+          <div className="space-y-3">
+            <h3 className="text-sm font-semibold text-white">Company</h3>
+            <ul className="space-y-2">
               <li>
                 <button
-                  onClick={() => navigate('/login')}
-                  className="hover:text-slate-950 transition-colors"
-                >
-                  Instructor Sign In
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => navigate('/login')}
-                  className="hover:text-slate-950 transition-colors"
-                >
-                  Student Portal
-                </button>
-              </li>
-              <li>
-                <button
+                  type="button"
                   onClick={() => navigate('/demo')}
-                  className="hover:text-slate-950 transition-colors"
+                  className="hover:text-white transition-colors"
+                >
+                  Book a Demo
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => navigate('/login')}
+                  className="hover:text-white transition-colors"
+                >
+                  Instructor &amp; Admin Portal
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => navigate('/login')}
+                  className="hover:text-white transition-colors"
+                >
+                  Student Check-In
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          {/* Support */}
+          <div className="space-y-3">
+            <h3 className="text-sm font-semibold text-white">Support</h3>
+            <ul className="space-y-2">
+              <li>
+                <button
+                  type="button"
+                  onClick={() => navigate('/register')}
+                  className="hover:text-white transition-colors"
+                >
+                  Create Free Account
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => navigate('/demo')}
+                  className="hover:text-white transition-colors"
                 >
                   Demo Credentials
                 </button>
               </li>
-            </ul>
-          </div>
-
-          {/* Compliance */}
-          <div className="space-y-2.5">
-            <div className="font-semibold text-slate-900 uppercase font-mono tracking-wider text-[11px]">
-              Compliance & Legal
-            </div>
-            <ul className="space-y-1.5 text-slate-600">
               <li>
-                <a href="#security" className="hover:text-slate-950 transition-colors">
-                  FERPA Compliance
-                </a>
-              </li>
-              <li>
-                <a href="#security" className="hover:text-slate-950 transition-colors">
-                  GDPR Article 9 Standard
-                </a>
-              </li>
-              <li>
-                <a href="#security" className="hover:text-slate-950 transition-colors">
-                  Zero Photo Retention Policy
-                </a>
-              </li>
-              <li>
-                <a href="#faq" className="hover:text-slate-950 transition-colors">
-                  Privacy FAQ
+                <a href="#console" className="hover:text-white transition-colors">
+                  Verification Status
                 </a>
               </li>
             </ul>
           </div>
-
         </div>
 
-        <div className="pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-slate-500 text-[11px]">
+        <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-violet-300/70 text-[11px]">
+          <button
+            type="button"
+            onClick={() => navigate('/')}
+            className="inline-flex items-center gap-2 text-white font-semibold hover:opacity-90 transition-opacity"
+          >
+            <img
+              src="/dark mode logo.png"
+              alt="AttendEase Logo"
+              className="w-7 h-7 rounded-xl object-contain"
+            />
+            <span className="text-sm font-bold tracking-tight">AttendEase</span>
+          </button>
           <div>
-            &copy; {new Date().getFullYear()} AttendEase. Cryptographically certified on-premises attendance.
-          </div>
-          <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-emerald-500" />
-            <span>Verification Gateway Operational</span>
+            &copy; {new Date().getFullYear()} AttendEase. All rights reserved.
           </div>
         </div>
       </div>
